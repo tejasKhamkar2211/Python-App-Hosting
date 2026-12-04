@@ -7,97 +7,172 @@
     <title>Wildlife Explorer</title>
 
     <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
 
-        body {
-            font-family: Arial, sans-serif;
-            background: #f3f7f2;
-            color: #26352a;
-        }
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
 
-        header {
-            background: #123b29;
-            color: white;
-            text-align: center;
-            padding: 45px 20px;
-        }
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
-        header h1 {
-            font-size: 38px;
-            margin-bottom: 12px;
-        }
+body {
+    font-family: 'Poppins', sans-serif;
+    color: #ffffff;
+    min-height: 100vh;
 
-        header p {
-            color: #d4e8d8;
-        }
+    background:
+        radial-gradient(circle at 10% 20%, rgba(34, 197, 94, 0.18), transparent 35%),
+        radial-gradient(circle at 90% 80%, rgba(16, 185, 129, 0.15), transparent 35%),
+        linear-gradient(135deg, #061b13, #0b3020, #102d24, #061b13);
 
-        .container {
-            max-width: 1200px;
-            margin: 35px auto;
-            padding: 0 20px;
-        }
+    background-attachment: fixed;
+}
 
-        .animals {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-            gap: 25px;
-        }
+header {
+    min-height: 320px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 60px 20px;
 
-        .card {
-            background: white;
-            border-radius: 15px;
-            overflow: hidden;
-            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
-            transition: 0.3s;
-        }
+    background:
+        linear-gradient(rgba(3, 20, 13, 0.65), rgba(3, 20, 13, 0.85)),
+        url('https://images.unsplash.com/photo-1448375240586-882707db888b?w=1600')
+        center/cover no-repeat;
 
-        .card:hover {
-            transform: translateY(-7px);
-        }
+    border-bottom: 2px solid rgba(74, 222, 128, 0.3);
+}
 
-        .card img {
-            width: 100%;
-            height: 210px;
-            object-fit: cover;
-        }
+header h1 {
+    font-size: clamp(32px, 5vw, 55px);
+    font-weight: 800;
+    color: #86efac;
+    letter-spacing: 1px;
+    margin-bottom: 15px;
+    text-shadow: 0 4px 20px rgba(0,0,0,0.6);
+}
 
-        .content {
-            padding: 20px;
-        }
+header p {
+    font-size: 16px;
+    color: #e0f2e7;
+    letter-spacing: 0.5px;
+}
 
-        .category {
-            color: #24834c;
-            font-size: 12px;
-            font-weight: bold;
-            text-transform: uppercase;
-        }
+.container {
+    max-width: 1250px;
+    margin: 55px auto;
+    padding: 0 25px;
+}
 
-        h2 {
-            margin: 10px 0;
-        }
+.animals {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+    gap: 30px;
+}
 
-        .scientific {
-            color: #777;
-            font-style: italic;
-            margin-bottom: 12px;
-        }
+.card {
+    background: rgba(255, 255, 255, 0.07);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(134, 239, 172, 0.2);
+    border-radius: 20px;
+    overflow: hidden;
 
-        .fact {
-            margin-top: 12px;
-            line-height: 1.5;
-        }
+    box-shadow: 0 10px 35px rgba(0,0,0,0.25);
 
-        footer {
-            background: #123b29;
-            color: white;
-            text-align: center;
-            padding: 25px;
-            margin-top: 50px;
-        }
+    transition: all 0.35s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    border-color: #4ade80;
+    box-shadow: 0 15px 40px rgba(34, 197, 94, 0.2);
+}
+
+.card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.card:hover img {
+    transform: scale(1.06);
+}
+
+.content {
+    padding: 24px;
+}
+
+.category {
+    display: inline-block;
+    background: rgba(34, 197, 94, 0.15);
+    color: #86efac;
+    padding: 6px 13px;
+    border-radius: 30px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+h2 {
+    color: #ffffff;
+    font-size: 21px;
+    margin: 14px 0 8px;
+}
+
+.scientific {
+    color: #a7cbb4;
+    font-size: 13px;
+    font-style: italic;
+    margin-bottom: 15px;
+}
+
+.content p {
+    color: #d1e7d8;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.content strong {
+    color: #86efac;
+}
+
+.fact {
+    margin-top: 15px;
+    padding-top: 12px;
+    border-top: 1px solid rgba(134, 239, 172, 0.2);
+}
+
+footer {
+    background: rgba(0, 0, 0, 0.35);
+    border-top: 1px solid rgba(134, 239, 172, 0.2);
+    color: #a7cbb4;
+    text-align: center;
+    padding: 30px 20px;
+    margin-top: 60px;
+    font-size: 13px;
+}
+
+@media (max-width: 600px) {
+    header {
+        min-height: 250px;
+    }
+
+    .container {
+        margin: 30px auto;
+        padding: 0 15px;
+    }
+
+    .animals {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+}
+
     </style>
 </head>
 
