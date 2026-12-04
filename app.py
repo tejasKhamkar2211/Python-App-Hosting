@@ -26,7 +26,7 @@ animals = [
         "scientific": "Ailurus fulgens",
         "habitat": "Himalayan Forests",
         "fact": "Red pandas spend most of their time in trees.",
-        "image": "https://images.unsplash.com/photo-1590691566903-8c2f7c6a8d6c?w=600"
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkYHvmMfE2_HhUHaSWK17JdhoOqDF-fL9D_m2ZH5BjZA&s=10"
     },
     {
         "name": "Snow Leopard",
